@@ -1,0 +1,915 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f7fb;
+    color: #263247;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.navbar {
+    min-height: 62px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    border-bottom: 1px solid #e5eaf2;
+}
+
+.brand {
+    color: #5145e5;
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 24px;
+}
+
+.menu a,
+.daftar-kategori a {
+    color: #68758a;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.daftar-kategori a:hover {
+    color: #5145e5;
+}
+
+.halaman {
+    width: min(1120px, 94%);
+    min-height: 650px;
+    margin: 0 auto;
+    padding: 28px 24px;
+    background: #f8fafc;
+}
+
+.info-header {
+    display: flex;
+    justify-content: space-between;
+    color: #64748b;
+    font-size: 12px;
+    margin: 0 0 12px;
+}
+
+.konten {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 270px;
+    gap: 24px;
+    align-items: start;
+}
+
+.kartu-katalog,
+.sidebar {
+    background: #ffffff;
+    border: 1px solid #e1e7ef;
+    border-radius: 9px;
+    padding: 24px;
+    box-shadow: 0 1px 2px rgba(20, 35, 60, 0.03);
+}
+
+.kartu-katalog h1 {
+    margin: 0 0 10px;
+    color: #263247;
+    font-size: 25px;
+}
+
+.ringkas {
+    margin: 0 0 16px;
+    color: #758196;
+    font-size: 13px;
+    line-height: 1.2;
+}
+
+.tabel-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabel-data {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.tabel-data caption {
+    padding: 0 0 12px;
+    text-align: left;
+    color: #758196;
+    font-style: italic;
+}
+
+.tabel-data th,
+.tabel-data td {
+    padding: 10px 9px;
+    border: 1px solid #dfe5ee;
+    text-align: left;
+    vertical-align: top;
+}
+
+.tabel-data th {
+    background: #edf1f7;
+    color: #263247;
+    font-weight: 700;
+}
+
+.tabel-data tbody tr:nth-child(even) {
+    background: #fafbfd;
+}
+
+.dekade {
+    color: #7b8798;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.sidebar {
+    padding: 20px;
+}
+
+.sidebar section + section {
+    margin-top: 24px;
+}
+
+.sidebar h2 {
+    margin: 0 0 12px;
+    color: #263247;
+    font-size: 16px;
+}
+
+.daftar-kategori {
+    margin: 0;
+    padding: 0 0 0 17px;
+    line-height: 2.1;
+}
+
+.form-buku {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-buku label {
+    margin-top: 3px;
+    color: #39465b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.form-buku input,
+.form-buku select {
+    width: 100%;
+    min-height: 38px;
+    padding: 8px 10px;
+    border: 1px solid #d9e0ea;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #263247;
+    font: inherit;
+}
+
+.form-buku input:focus,
+.form-buku select:focus {
+    outline: 2px solid #d9d5ff;
+    border-color: #6659ed;
+}
+
+.form-buku button {
+    min-height: 39px;
+    margin-top: 8px;
+    border: 0;
+    border-radius: 6px;
+    background: #5145e5;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.form-buku button:hover {
+    background: #4035c8;
+}
+
+.pesan-sukses,
+.pesan-error,
+.pesan-kosong {
+    margin: 14px 0;
+    padding: 12px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.pesan-sukses {
+    border: 1px solid #a7edce;
+    background: #ecfdf5;
+    color: #16734b;
+}
+
+.pesan-error {
+    border: 1px solid #fecaca;
+    background: #fef2f2;
+    color: #b42318;
+}
+
+.pesan-kosong {
+    border: 1px solid #e1e7ef;
+    background: #f8fafc;
+    color: #64748b;
+}
+
+.kaki {
+    padding: 18px 12px 24px;
+    color: #8490a2;
+    text-align: center;
+    font-size: 12px;
+}
+
+.kaki p {
+    margin: 4px 0;
+}
+
+@media (max-width: 760px) {
+    .navbar {
+        padding: 14px 5%;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .konten {
+        grid-template-columns: 1fr;
+    }
+
+    .halaman {
+        padding: 20px 12px;
+    }
+
+    .kartu-katalog,
+    .sidebar {
+        padding: 18px;
+    }
+
+    .info-header {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+}
+
+/* ===== HALAMAN LOGIN ===== */
+
+.latar-masuk {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: #f5f7fb;
+}
+
+.kartu-masuk {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e1e7ef;
+    border-radius: 9px;
+    box-shadow: 0 1px 3px rgba(20, 35, 60, 0.05);
+}
+
+.kartu-masuk h1 {
+    margin: 0 0 10px;
+    color: #263247;
+    font-size: 22px;
+}
+
+.kartu-masuk p {
+    margin: 0 0 22px;
+    color: #758196;
+    font-size: 13px;
+}
+
+.kartu-masuk .form-vertikal {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.kartu-masuk label {
+    color: #39465b;
+    font-size: 13px;
+}
+
+.kartu-masuk input {
+    width: 100%;
+    min-height: 38px;
+    padding: 8px 10px;
+    border: 1px solid #d9e0ea;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.kartu-masuk input:focus {
+    outline: 2px solid #d9d5ff;
+    border-color: #6659ed;
+}
+
+.kartu-masuk button {
+    align-self: flex-start;
+    min-height: 38px;
+    margin-top: 3px;
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 6px;
+    background: #5145e5;
+    color: white;
+    cursor: pointer;
+}
+
+.kartu-masuk button:hover {
+    background: #4035c8;
+}
+
+/* ===== TOMBOL AKSI BUKU ===== */
+
+.aksi {
+    white-space: nowrap;
+}
+
+.tombol-ubah,
+.tombol-hapus {
+    display: inline-block;
+    padding: 7px 10px;
+    margin: 2px;
+    border-radius: 5px;
+    font-size: 12px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.tombol-ubah {
+    background: #5145e5;
+    color: white;
+}
+
+.tombol-hapus {
+    background: #dc2626;
+    color: white;
+    border: none;
+}
+
+.form-hapus {
+    display: inline;
+}
+
+.ringkasan {
+    margin-top: 25px;
+}
+
+.ringkasan h2 {
+    margin-bottom: 12px;
+}
+
+.ringkasan p {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+/* Tema terang */
+.tema-terang {
+    background: #ffffff;
+    color: #263247;
+}
+
+/* Tema gelap */
+.tema-gelap .tabel-data th,
+.tema-gelap .tabel-data td {
+    color: #263247;
+    background-color: #ffffff;
+}
+
+.tema-gelap .tabel-data th {
+    background-color: #edf1f7;
+}
+
+/* Form tambah dan ubah buku */
+.form-buku p {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+}
+
+.form-buku {
+    max-width: 300px;
+}
+
+/* Memperkecil form tambah buku */
+.form-buku {
+    max-width: 500px;
+    gap: 5px;
+}
+
+.form-buku p {
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+.form-buku input,
+.form-buku select {
+    min-height: 34px;
+    padding: 6px 9px;
+}
+
+.form-buku button {
+    min-height: 35px;
+    margin-top: 3px;
+    padding: 6px 12px;
+}
+
+/* Khusus halaman tambah buku */
+.halaman-tambah {
+    width: min(650px, 94%);
+    min-height: auto;
+    margin: 25px auto;
+    padding: 24px;
+}
+
+.form-buku {
+    max-width: 100%;
+}
+/* Pilihan tema */
+.form-tema {
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* Tema gelap */
+body:has(.tema-gelap) {
+    background: #111827;
+}
+
+.tema-gelap {
+    background: #111827;
+    color: #f8fafc;
+}
+
+.tema-gelap .kartu-katalog,
+.tema-gelap .sidebar {
+    background: #1f2937;
+    border-color: #374151;
+}
+
+.tema-gelap h1,
+.tema-gelap h2,
+.tema-gelap p,
+.tema-gelap label {
+    color: #f8fafc;
+}
+
+.tema-gelap .tabel-data th {
+    background: #374151;
+    color: #ffffff;
+}
+
+.tema-gelap .tabel-data td {
+    background: #1f2937;
+    color: #f8fafc;
+    border-color: #374151;
+}
+
+.tema-gelap .ringkas,
+.tema-gelap .daftar-kategori a {
+    color: #cbd5e1;
+}
+
+/* ===== PERBAIKAN TEMA GELAP ===== */
+
+body:has(.tema-gelap) {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* Area utama halaman */
+.halaman:has(.tema-gelap) {
+    background: #0f172a;
+}
+
+/* Navbar */
+body:has(.tema-gelap) .navbar {
+    background: #1e293b;
+    border-bottom: 1px solid #334155;
+}
+
+body:has(.tema-gelap) .navbar .menu a {
+    color: #cbd5e1;
+}
+
+body:has(.tema-gelap) .navbar .menu a:hover {
+    color: #a5b4fc;
+}
+
+/* Kartu katalog dan sidebar */
+.tema-gelap .kartu-katalog,
+.tema-gelap .sidebar {
+    background: #1e293b;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+.tema-gelap h1,
+.tema-gelap h2 {
+    color: #f8fafc;
+}
+
+.tema-gelap .ringkas,
+.tema-gelap .daftar-kategori a {
+    color: #cbd5e1;
+}
+
+/* Tabel */
+.tema-gelap .tabel-data th {
+    background: #334155;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+.tema-gelap .tabel-data td {
+    background: #1e293b;
+    color: #e2e8f0;
+    border-color: #334155;
+}
+
+.tema-gelap .tabel-data tbody tr:nth-child(even) {
+    background: #263449;
+}
+
+.tema-gelap .tabel-data tbody tr:nth-child(even) td {
+    background: #263449;
+}
+
+.tema-gelap .tabel-data caption {
+    color: #94a3b8;
+}
+
+/* Form pencarian dan pilihan tema */
+.tema-gelap input,
+.tema-gelap select {
+    background: #334155;
+    color: #f8fafc;
+    border: 1px solid #475569;
+}
+
+.tema-gelap input::placeholder {
+    color: #94a3b8;
+}
+
+/* Footer */
+body:has(.tema-gelap) .kaki {
+    color: #94a3b8;
+}
+
+/* ===== FORM PILIH TEMA ===== */
+
+.form-tema {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 18px 0;
+    padding: 12px 14px;
+    width: fit-content;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.form-tema label {
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-tema select {
+    min-width: 110px;
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: white;
+    color: #263247;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.form-tema button {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #5145e5;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.form-tema button:hover {
+    background: #4035c8;
+}
+
+/* Tampilan gelap */
+.tema-gelap .form-tema {
+    background: #263449;
+    border-color: #475569;
+}
+
+.tema-gelap .form-tema label {
+    color: #e2e8f0;
+}
+
+.tema-gelap .form-tema select {
+    background: #334155;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+@media (max-width: 480px) {
+    .form-tema {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+}
+
+/* ===== TEMA GELAP GLOBAL ===== */
+
+body.tema-gelap {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* Navbar */
+body.tema-gelap .navbar {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+body.tema-gelap .navbar a {
+    color: #cbd5e1;
+}
+
+/* Area halaman */
+body.tema-gelap .halaman,
+body.tema-gelap .konten {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* Kartu dan panel */
+body.tema-gelap .kartu-katalog,
+body.tema-gelap .sidebar,
+body.tema-gelap .kartu-form,
+body.tema-gelap .kartu-aktivitas {
+    background: #1e293b;
+    color: #e2e8f0;
+    border-color: #334155;
+}
+
+/* Judul dan teks */
+body.tema-gelap h1,
+body.tema-gelap h2,
+body.tema-gelap h3,
+body.tema-gelap label {
+    color: #f8fafc;
+}
+
+body.tema-gelap p,
+body.tema-gelap .ringkas {
+    color: #cbd5e1;
+}
+
+/* Tabel */
+body.tema-gelap .tabel-data th {
+    background: #334155;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+body.tema-gelap .tabel-data td {
+    background: #1e293b;
+    color: #e2e8f0;
+    border-color: #334155;
+}
+
+/* Input dan pilihan */
+body.tema-gelap input,
+body.tema-gelap select,
+body.tema-gelap textarea {
+    background: #334155;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+/* Footer */
+body.tema-gelap .kaki {
+    color: #94a3b8;
+}
+/* ==============================
+   PERBAIKAN TEMA GELAP GLOBAL
+============================== */
+
+body.tema-gelap {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* Area halaman */
+body.tema-gelap .halaman {
+    background: transparent;
+    color: #e2e8f0;
+}
+
+/* Area konten */
+body.tema-gelap .konten {
+    background: transparent;
+    color: #e2e8f0;
+}
+
+/* Kartu dan panel */
+body.tema-gelap .kartu-katalog,
+body.tema-gelap .sidebar,
+body.tema-gelap .kartu-form,
+body.tema-gelap .kartu-aktivitas {
+    background: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+}
+
+/* Judul dan teks */
+body.tema-gelap h1,
+body.tema-gelap h2,
+body.tema-gelap h3,
+body.tema-gelap label {
+    color: #f8fafc;
+}
+
+body.tema-gelap p,
+body.tema-gelap .ringkas {
+    color: #cbd5e1;
+}
+
+/* Input dan pilihan */
+body.tema-gelap input,
+body.tema-gelap select,
+body.tema-gelap textarea {
+    background: #334155;
+    color: #f8fafc;
+    border: 1px solid #475569;
+}
+
+/* Tabel */
+body.tema-gelap .tabel-data th {
+    background: #334155;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+body.tema-gelap .tabel-data td {
+    background: #1e293b;
+    color: #e2e8f0;
+    border-color: #334155;
+}
+
+/* Footer */
+body.tema-gelap .kaki {
+    color: #cbd5e1;
+}
+/* Tombol keluar semua sesi */
+.btn-semua-sesi {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-semua-sesi:hover {
+    background: #b91c1c;
+    transform: translateY(-1px);
+}
+/* ==============================
+   TEMA GELAP HALAMAN LOGIN
+============================== */
+
+body.tema-gelap .kartu-masuk {
+    background: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+}
+
+body.tema-gelap .kartu-masuk h1,
+body.tema-gelap .kartu-masuk h2,
+body.tema-gelap .kartu-masuk label {
+    color: #f8fafc;
+}
+
+body.tema-gelap .kartu-masuk p {
+    color: #cbd5e1;
+}
+
+body.tema-gelap .kartu-masuk input {
+    background: #334155;
+    color: #f8fafc;
+    border: 1px solid #475569;
+}
+
+body.tema-gelap .kartu-masuk input::placeholder {
+    color: #94a3b8;
+}
+/* ==============================
+   LOGIN - TEMA GELAP
+============================== */
+
+body.latar-masuk {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #f1f5f9;
+}
+
+body.latar-masuk.tema-gelap {
+    background: #0f172a;
+}
+
+body.latar-masuk.tema-gelap .kartu-masuk {
+    background: #1e293b;
+    border-color: #334155;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+body.latar-masuk.tema-gelap .kartu-masuk h1,
+body.latar-masuk.tema-gelap .kartu-masuk label {
+    color: #f8fafc;
+}
+
+body.latar-masuk.tema-gelap .kartu-masuk p {
+    color: #cbd5e1;
+}
+
+body.latar-masuk.tema-gelap .kartu-masuk input {
+    background: #334155;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+body.latar-masuk.tema-gelap .kartu-masuk input::placeholder {
+    color: #94a3b8;
+}
+
+body.latar-masuk.tema-gelap .kartu-masuk input:focus {
+    outline-color: #818cf8;
+    border-color: #818cf8;
+}
+/* Notifikasi berhasil pada mode gelap */
+body.tema-gelap .pesan-sukses {
+    background: #14532d;
+    color: #dcfce7;
+    border: 1px solid #166534;
+}
+/* Notifikasi berhasil */
+.pesan-sukses {
+    padding: 12px 14px;
+    margin: 15px 0;
+    border-radius: 7px;
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+    font-size: 14px;
+}
+
+/* Notifikasi berhasil - mode gelap */
+body.tema-gelap .pesan-sukses {
+    background: #14532d;
+    color: #dcfce7;
+    border: 1px solid #22c55e;
+}
+
+/* Notifikasi error - mode gelap */
+body.tema-gelap .pesan-error {
+    background: #7f1d1d;
+    color: #fee2e2;
+    border: 1px solid #ef4444;
+}
